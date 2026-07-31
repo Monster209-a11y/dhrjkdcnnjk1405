@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VERIFIX - AI Content Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <svg width="20" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 2Z" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>VERIFIX</span>
+        </div>
+        <div class="lang">EN</div>
+    </header>
+
+    <main>
+        <h1>AI Content Detector for Video</h1>
+
+        <div class="card">
+            <div class="upload-section">
+                <div class="upload-title">VIDEO</div>
+                
+                <div class="dropzone" id="dropzone">
+                    <input type="file" id="videoInput" accept="video/*" style="display: none;">
+                    
+                    <div id="uploadPrompt" class="upload-prompt">
+                        <svg class="dropzone-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="m10 8 6 4-6 4V8z"></path>
+                        </svg>
+                        <div class="dropzone-text">Upload Video</div>
+                    </div>
+
+                    <div id="videoPreviewContainer" class="preview-container" style="display: none;">
+                        <video id="videoPreview" muted></video>
+                        <div class="preview-overlay">
+                            <span>Change Video</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="or-divider">OR</div>
+
+                <div class="url-input-container">
+                    <input type="text" id="urlInput" class="url-input" placeholder="Paste URL">
+                    <svg class="url-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m10 8 6 4-6 4V8z"></path>
+                    </svg>
+                </div>
+
+                <button id="submitBtn" class="submit-btn">Check Video</button>
+
+                <div id="resultSection" class="result-section" style="display: none;">
+                    <div id="resultCard" class="result-card">
+                        <div id="resultText" class="result-text"></div>
+                    </div>
+                    <button id="resetBtn" class="reset-btn">Check Another Video</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="advantages">
+            <div class="advantage-item">
+                <span class="icon">⚡</span> Fast
+            </div>
+            <div class="advantage-item">
+                <span class="icon">✔</span> Accurate
+            </div>
+            <div class="advantage-item">
+                <span class="icon">🔒</span> Confidential
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a href="#">About Project</a>
+        <span>|</span>
+        <a href="#">Contacts</a>
+        <span>|</span>
+        <span>VERIFIX © 2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
